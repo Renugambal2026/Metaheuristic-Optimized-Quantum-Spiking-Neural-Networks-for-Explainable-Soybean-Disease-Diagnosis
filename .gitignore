@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+package-lock.json
+manuscript/content.json
+manuscript/manuscript.docx
+*.pdf
+.DS_Store
